@@ -12,12 +12,14 @@ use App\Storage\Reader;
 use App\Storage\StreamWriter;
 use App\Storage\Writer;
 
-if (count($argv) !== 4) {
+$args = $_SERVER['argv'];
+
+if (count($args) !== 4) {
     fwrite(STDERR, 'Usage: product_create.php <id> <name> <price>' . PHP_EOL);
     exit(1);
 }
 
-[, $id, $name, $price] = $argv;
+[, $id, $name, $price] = $args;
 
 if (preg_match(ProductRepository::ID_PATTERN, $id) !== 1) {
     fwrite(STDERR, 'Invalid product id: ' . $id . PHP_EOL);
