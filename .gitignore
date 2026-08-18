@@ -1,0 +1,6 @@
+.idea/
+/storage/*
+!/storage/.gitkeep
+/vendor
+/coverage
+/.phpunit.result.cache

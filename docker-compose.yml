@@ -1,0 +1,8 @@
+services:
+  vgl-cc-php-cli:
+    container_name: vgl-cc-php-cli
+    build:
+      context: .
+      dockerfile: devops/Dockerfile
+    volumes:
+      - ./:/var/www
